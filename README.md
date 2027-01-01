@@ -64,8 +64,20 @@
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logoColor=white)
 
-- **LangChain:** LCEL, Prompt Templates, Output Parsers, Tool Calling, Splitters, Embeddings, MMR Retrieval
-- **LangGraph:** StateGraph, Conditional Routing, Cyclic Retry Loops, Guardrails, HITL
+- **LangChain:** 
+![LCEL](https://img.shields.io/badge/LCEL-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Prompt Templates](https://img.shields.io/badge/Prompt_Templates-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Output Parsers](https://img.shields.io/badge/Output_Parsers-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Text Splitters](https://img.shields.io/badge/Text_Splitters-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Embeddings](https://img.shields.io/badge/Embeddings-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![MMR Retrieval](https://img.shields.io/badge/MMR_Retrieval-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+- **LangGraph:**
+![StateGraph](https://img.shields.io/badge/StateGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Conditional Routing](https://img.shields.io/badge/Conditional_Routing-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Retry Loops](https://img.shields.io/badge/Cyclic_Retry_Loops-FF6F00?style=for-the-badge&logoColor=white)
+![Guardrails](https://img.shields.io/badge/Guardrails-E92063?style=for-the-badge&logoColor=white)
+![HITL](https://img.shields.io/badge/Human_in_the_Loop-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 **Backend, Frontend & Databases**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
