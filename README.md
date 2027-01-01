@@ -105,9 +105,14 @@
 
 <div align="center">
 
-![Siva's GitHub Stats](https://github-readme-stats.vercel.app/api?username=NANI-31&theme=dark&hide_border=true&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NANI-31&theme=dark&hide_border=true&layout=compact&include_all_commits=true)
+# 📊 GitHub Stats:
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=NANI-31&theme=dark&hide_border=true)
+![](https://github-readme-stats.shion.dev/api?username=nani-31&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=nani-31&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=nani-31&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+---
+
+[![](https://komarev.com/ghpvc/?username=nani-31&icon=0&color=0)](https://visitcount.itsvg.in)
 
 </div>
